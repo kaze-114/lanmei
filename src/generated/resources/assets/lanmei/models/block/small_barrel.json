@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "lanmei:block/small_barrel_front",
+    "side": "lanmei:block/small_barrel_side",
+    "top": "lanmei:block/small_barrel_top"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:cranberry"
+    },
+    {
+      "item": "lanmei:flour"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "lanmei:cranberry_cookie",
+    "count": 3
+  }
+}

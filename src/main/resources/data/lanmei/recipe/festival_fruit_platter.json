@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:select_fruit"
+    },
+    {
+      "item": "lanmei:orange"
+    },
+    {
+      "item": "lanmei:cherry"
+    }
+  ],
+  "result": {
+    "id": "lanmei:fruit_platter",
+    "count": 1
+  }
+}

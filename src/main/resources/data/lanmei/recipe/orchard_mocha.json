@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:espresso"
+    },
+    {
+      "item": "lanmei:chocolate"
+    },
+    {
+      "item": "minecraft:milk_bucket"
+    }
+  ],
+  "result": {
+    "id": "lanmei:mocha",
+    "count": 1
+  }
+}

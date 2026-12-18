@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:raspberry"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "minecraft:vine"
+    }
+  ],
+  "result": {
+    "id": "lanmei:grape",
+    "count": 1
+  }
+}

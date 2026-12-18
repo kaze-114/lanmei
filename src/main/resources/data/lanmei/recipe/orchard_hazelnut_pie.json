@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:hazelnut"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "id": "lanmei:hazelnut_pie",
+    "count": 1
+  }
+}

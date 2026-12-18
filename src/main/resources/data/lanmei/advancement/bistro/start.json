@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "lanmei:open_sign"
+    },
+    "title": {
+      "text": "小店开张"
+    },
+    "description": {
+      "text": "获得一块营业牌"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/stripped_spruce_log.png"
+  },
+  "criteria": {
+    "open_sign": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:open_sign"
+          }
+        ]
+      }
+    }
+  }
+}

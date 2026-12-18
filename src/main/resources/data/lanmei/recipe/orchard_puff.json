@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:cream"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "id": "lanmei:puff",
+    "count": 1
+  }
+}

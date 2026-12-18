@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:strawberry"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "lanmei:cream"
+    }
+  ],
+  "result": {
+    "id": "lanmei:strawberry_cake",
+    "count": 1
+  }
+}

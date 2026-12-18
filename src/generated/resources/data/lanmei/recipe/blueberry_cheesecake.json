@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:foods/cheese"
+    },
+    {
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "tag": "c:crops/wheat"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "lanmei:blueberry_cheesecake"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "lanmei:block/peach_leaves"
+    },
+    "berries=true": {
+      "model": "lanmei:block/peach_leaves_ripe"
+    }
+  }
+}

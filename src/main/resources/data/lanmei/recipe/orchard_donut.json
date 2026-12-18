@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "lanmei:butter"
+    }
+  ],
+  "result": {
+    "id": "lanmei:donut",
+    "count": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "lanmei:flour"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "lanmei:blueberry_macaron",
+    "count": 1
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:lapis_lazuli"
+    },
+    {
+      "item": "lanmei:cafe_token"
+    }
+  ],
+  "result": {
+    "id": "lanmei:berry_tile",
+    "count": 16
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "lanmei:coffee_machine",
+  "stage": "brew",
+  "water": 250,
+  "ingredient": {
+    "item": "lanmei:dark_grounds"
+  },
+  "result": {
+    "id": "lanmei:strong_coffee",
+    "count": 1
+  }
+}

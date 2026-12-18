@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:orchardapple"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "lanmei:apple_pie",
+    "count": 1
+  }
+}

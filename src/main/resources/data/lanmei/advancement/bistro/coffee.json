@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "lanmei:coffee"
+    },
+    "title": {
+      "text": "第一杯咖啡"
+    },
+    "description": {
+      "text": "获得一杯咖啡"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "coffee": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:coffee"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "lanmei:bistro/start",
+  "rewards": {
+    "experience": 40,
+    "loot": [
+      "lanmei:festival_reward"
+    ]
+  }
+}

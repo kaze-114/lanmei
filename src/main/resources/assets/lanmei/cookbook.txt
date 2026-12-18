@@ -1,0 +1,281 @@
+lanmei:banquet_board 工作台 · 订单板 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 → ×1
+lanmei:berry_lantern 工作台 · 蓝色染料 + 蓝莓金币 + 蓝莓金币 → ×1
+lanmei:berry_tile 工作台 · 青金石 + 蓝莓金币 → ×16
+lanmei:brunch_board 工作台 · 订单板 + 蓝莓金币 + 蓝莓金币 → ×1
+lanmei:golden_cup 工作台 · 金锭 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 + 蓝莓金币 → ×1
+lanmei:matcha_lantern 工作台 · 绿色染料 + 蓝莓金币 + 蓝莓金币 → ×1
+lanmei:mint_tile 工作台 · 海晶碎片 + 蓝莓金币 → ×16
+lanmei:peach_lantern 工作台 · 粉红色染料 + 蓝莓金币 + 蓝莓金币 → ×1
+lanmei:apple_pie 工作台 · 苹果 + 面团 + 糖 → ×1
+lanmei:banana_sapling 工作台 · 黄色羊毛 + 橡树树苗 + 骨粉 → ×1
+lanmei:banana_split 工作台 · 香蕉片 + 香草冰激凌 + 巧克力 → ×1
+lanmei:berry_awning 工作台 · 白色羊毛 + 紫色染料 → ×1
+lanmei:berry_curtain 工作台 · 线 + 紫色染料 → ×1
+lanmei:berry_lamp 工作台 · 灯笼 + 紫色染料 → ×1
+lanmei:berry_sofa 工作台 · 蓝莓沙发 + 紫色染料 → ×1
+lanmei:berry_table 工作台 · 咖啡桌 + 紫色染料 → ×1
+lanmei:brass_awning 工作台 · 白色羊毛 + 黄色染料 → ×1
+lanmei:brass_curtain 工作台 · 线 + 黄色染料 → ×1
+lanmei:brass_lamp 工作台 · 灯笼 + 黄色染料 → ×1
+lanmei:brass_sofa 工作台 · 蓝莓沙发 + 黄色染料 → ×1
+lanmei:brass_table 工作台 · 咖啡桌 + 黄色染料 → ×1
+lanmei:breakfast 工作台 · 香煎培根 + 煎蛋 + 烤吐司 → ×1
+lanmei:butter_toast 工作台 · 烤吐司 + 黄油 → ×1
+lanmei:cherry_pie 工作台 · 樱桃 + 面团 + 鸡蛋 → ×1
+lanmei:cherry_sapling 工作台 · 樱桃树苗 + 橡树树苗 + 骨粉 → ×1
+lanmei:cherry_soda 工作台 · 樱桃 + 碎冰 + 糖水 → ×1
+lanmei:cherry_waffle 工作台 · 原味华夫饼 + 樱桃 + 奶油 → ×1
+lanmei:coconutpalm_sapling 工作台 · 可可豆 + 橡树树苗 + 骨粉 → ×1
+lanmei:cutting_board 工作台 · 平滑石头 + 铁锭 + 木剑 → ×1
+lanmei:flat_white 工作台 · 浓缩咖啡 + 奶泡 → ×1
+lanmei:fountain 工作台 · 平滑石头 + 铁锭 + 巧克力 → ×1
+lanmei:frother 工作台 · 平滑石头 + 铁锭 + 铁桶 → ×1
+lanmei:fruit_platter 工作台 · 精选鲜果 + 橙子 + 樱桃 → ×1
+lanmei:ice_awning 工作台 · 白色羊毛 + 淡蓝色染料 → ×1
+lanmei:ice_curtain 工作台 · 线 + 淡蓝色染料 → ×1
+lanmei:ice_lamp 工作台 · 灯笼 + 淡蓝色染料 → ×1
+lanmei:ice_maker 工作台 · 平滑石头 + 铁锭 + 雪块 → ×1
+lanmei:ice_sofa 工作台 · 蓝莓沙发 + 淡蓝色染料 → ×1
+lanmei:ice_table 工作台 · 咖啡桌 + 淡蓝色染料 → ×1
+lanmei:jam_awning 工作台 · 白色羊毛 + 红色染料 → ×1
+lanmei:jam_curtain 工作台 · 线 + 红色染料 → ×1
+lanmei:jam_lamp 工作台 · 灯笼 + 红色染料 → ×1
+lanmei:jam_sofa 工作台 · 蓝莓沙发 + 红色染料 → ×1
+lanmei:jam_table 工作台 · 咖啡桌 + 红色染料 → ×1
+lanmei:juicer 工作台 · 平滑石头 + 铁锭 + 玻璃瓶 → ×1
+lanmei:leaf_awning 工作台 · 白色羊毛 + 绿色染料 → ×1
+lanmei:leaf_curtain 工作台 · 线 + 绿色染料 → ×1
+lanmei:leaf_lamp 工作台 · 灯笼 + 绿色染料 → ×1
+lanmei:leaf_sofa 工作台 · 蓝莓沙发 + 绿色染料 → ×1
+lanmei:leaf_table 工作台 · 咖啡桌 + 绿色染料 → ×1
+lanmei:market_stall 工作台 · 木桶 + 绿宝石 → ×1
+lanmei:milk_awning 工作台 · 白色羊毛 + 白色染料 → ×1
+lanmei:milk_curtain 工作台 · 线 + 白色染料 → ×1
+lanmei:milk_lamp 工作台 · 灯笼 + 白色染料 → ×1
+lanmei:milk_sofa 工作台 · 蓝莓沙发 + 白色染料 → ×1
+lanmei:milk_table 工作台 · 咖啡桌 + 白色染料 → ×1
+lanmei:open_sign 工作台 · 橡木告示牌 + 绿宝石 → ×1
+lanmei:orange_sapling 工作台 · 橙色染料 + 橡树树苗 + 骨粉 → ×1
+lanmei:orchardapple_sapling 工作台 · 苹果 + 橡树树苗 + 骨粉 → ×1
+lanmei:pan 工作台 · 平滑石头 + 铁锭 + 铁锭 → ×1
+lanmei:peach_sapling 工作台 · 粉红色染料 + 橡树树苗 + 骨粉 → ×1
+lanmei:peach_tart 工作台 · 桃片 + 面团 + 奶油 → ×1
+lanmei:peach_tea 工作台 · 桃片 + 红茶 + 碎冰 → ×1
+lanmei:register 工作台 · 金锭 + 红石粉 + 箱子 → ×1
+lanmei:royal_parfait 工作台 · 金芒果 + 奶油 + 巨型蓝莓 → ×1
+lanmei:sprinkler 工作台 · 水桶 + 铁锭 + 铜锭 → ×1
+lanmei:sugar_syrup 工作台 · 糖 + 水桶 → ×1
+lanmei:toaster 工作台 · 平滑石头 + 铁锭 + 营火 → ×1
+lanmei:tropical_latte 工作台 · 椰子 + 浓缩咖啡 + 奶泡 → ×1
+lanmei:vending 工作台 · 平滑石头 + 铁锭 + 红石粉 → ×1
+lanmei:waffle_iron 工作台 · 平滑石头 + 铁锭 + 铁活板门 → ×1
+lanmei:affogato 工作台 · 浓缩咖啡 + 香草冰激凌 → ×1
+lanmei:americano 咖啡机 · 浅烘咖啡粉 + 水250mB → ×1
+lanmei:bean_crate 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 咖啡豆 → ×1
+lanmei:berry_pie 烤箱 · 草莓 + 蔓越莓 + 面团 → ×1
+lanmei:berry_tart 烤箱 · 覆盆子 + 黑莓 + 面团 → ×1
+lanmei:berry_tea 工作台 · 覆盆子 + 茶叶 + 虞美人 → ×1
+lanmei:black_tea 工作台 · 干茶叶 + 水桶 → ×1
+lanmei:blackberry 工作台 · 黑色染料 + 骨粉 → ×1
+lanmei:blackberry_cookie 烤箱 · 黑莓 + 面粉 + 糖 → ×3
+lanmei:blackberry_ice_cream 工作台 · 黑莓 + 奶油 + 冰 → ×1
+lanmei:blackberry_jam 工作台 · 黑莓 + 糖 + 玻璃瓶 → ×1
+lanmei:blackberry_juice 工作台 · 黑莓 + 玻璃瓶 → ×1
+lanmei:blackberry_pie 烤箱 · 黑莓 + 面团 + 鸡蛋 → ×1
+lanmei:blackberry_shake 工作台 · 黑莓 + 牛奶桶 + 糖 → ×1
+lanmei:blackberry_yogurt 工作台 · 黑莓 + 酸奶 → ×1
+lanmei:blender 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 玻璃 → ×1
+lanmei:blueberry_bagel 烤箱 · 蓝莓果实 + 面团 → ×1
+lanmei:blueberry_macaron 烤箱 · 蓝莓果实 + 面粉 + 鸡蛋 + 糖 → ×1
+lanmei:blueberry_yogurt 工作台 · 酸奶 + 蓝莓果实 → ×1
+lanmei:bubble_tea 工作台 · 红茶 + 牛奶桶 + 焦糖 → ×1
+lanmei:butter 工作台 · 奶油 + 牛奶桶 → ×1
+lanmei:cafe_lamp 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 灯笼 → ×1
+lanmei:cafe_table 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 云杉木台阶 → ×1
+lanmei:cappuccino 工作台 · 浓缩咖啡 + 奶油 → ×1
+lanmei:caramel 工作台 · 糖 + 糖 + 蜂蜜瓶 → ×1
+lanmei:caramel_macchiato 工作台 · 浓缩咖啡 + 焦糖 + 奶油 → ×1
+lanmei:cheese_press 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 活塞 → ×1
+lanmei:chocolate 工作台 · 可可豆 + 糖 + 牛奶桶 → ×1
+lanmei:coconut 工作台 · 可可豆 + 白色染料 → ×1
+lanmei:coconut_latte 工作台 · 椰肉 + 拿铁 → ×1
+lanmei:condensed_milk 工作台 · 牛奶桶 + 糖 + 糖 → ×1
+lanmei:counter 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 橡木台阶 → ×1
+lanmei:cranberry 工作台 · 甜菜根 + 骨粉 → ×1
+lanmei:cranberry_cookie 烤箱 · 蔓越莓 + 面粉 + 糖 → ×3
+lanmei:cranberry_ice_cream 工作台 · 蔓越莓 + 奶油 + 冰 → ×1
+lanmei:cranberry_jam 工作台 · 蔓越莓 + 糖 + 玻璃瓶 → ×1
+lanmei:cranberry_juice 工作台 · 蔓越莓 + 玻璃瓶 → ×1
+lanmei:cranberry_pie 烤箱 · 蔓越莓 + 面团 + 鸡蛋 → ×1
+lanmei:cranberry_shake 工作台 · 蔓越莓 + 牛奶桶 + 糖 → ×1
+lanmei:cranberry_yogurt 工作台 · 蔓越莓 + 酸奶 → ×1
+lanmei:cream 工作台 · 牛奶桶 + 糖 → ×1
+lanmei:croissant 烤箱 · 黄油 + 面团 → ×1
+lanmei:display_case 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 玻璃板 → ×1
+lanmei:donut 烤箱 · 面团 + 糖 + 黄油 → ×1
+lanmei:dough 工作台 · 面粉 + 水桶 → ×1
+lanmei:drying_rack 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 线 → ×1
+lanmei:espresso 咖啡机 · 中烘咖啡粉 + 水250mB → ×1
+lanmei:fermenter 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 木桶 → ×1
+lanmei:flour 工作台 · 小麦 → ×1
+lanmei:fridge 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 箱子 → ×1
+lanmei:fruit_basket 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 苹果 → ×1
+lanmei:green_tea 工作台 · 茶叶 + 水桶 → ×1
+lanmei:hand_mill 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 砂轮 → ×1
+lanmei:hazelnut 工作台 · 棕色蘑菇 + 骨粉 → ×1
+lanmei:hazelnut_cookie 烤箱 · 榛子 + 面粉 + 糖 → ×3
+lanmei:hazelnut_ice_cream 工作台 · 榛子 + 奶油 + 冰 → ×1
+lanmei:hazelnut_jam 工作台 · 榛子 + 糖 + 玻璃瓶 → ×1
+lanmei:hazelnut_juice 工作台 · 榛子 + 玻璃瓶 → ×1
+lanmei:hazelnut_latte 工作台 · 拿铁 + 榛子 → ×1
+lanmei:hazelnut_pie 烤箱 · 榛子 + 面团 + 鸡蛋 → ×1
+lanmei:hazelnut_shake 工作台 · 榛子 + 牛奶桶 + 糖 → ×1
+lanmei:hazelnut_yogurt 工作台 · 榛子 + 酸奶 → ×1
+lanmei:honey_syrup 工作台 · 蜂蜜瓶 + 糖 → ×1
+lanmei:honey_tea 工作台 · 绿茶 + 蜂蜜瓶 → ×1
+lanmei:hot_chocolate 工作台 · 巧克力 + 奶油 → ×1
+lanmei:ice_cream_maker 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 冰 → ×1
+lanmei:iced_americano 工作台 · 美式咖啡 + 冰 → ×1
+lanmei:lava_cake 烤箱 · 巧克力 + 面团 + 鸡蛋 → ×1
+lanmei:lemon 工作台 · 黄色染料 + 骨粉 → ×1
+lanmei:lemon_cookie 烤箱 · 柠檬 + 面粉 + 糖 → ×3
+lanmei:lemon_ice_cream 工作台 · 柠檬 + 奶油 + 冰 → ×1
+lanmei:lemon_jam 工作台 · 柠檬 + 糖 + 玻璃瓶 → ×1
+lanmei:lemon_juice 工作台 · 柠檬 + 玻璃瓶 → ×1
+lanmei:lemon_pie 烤箱 · 柠檬 + 面团 + 鸡蛋 → ×1
+lanmei:lemon_shake 工作台 · 柠檬 + 牛奶桶 + 糖 → ×1
+lanmei:lemon_tea 工作台 · 柠檬 + 红茶 → ×1
+lanmei:lemon_yogurt 工作台 · 柠檬 + 酸奶 → ×1
+lanmei:matcha 工作台 · 干茶叶 + 糖 → ×1
+lanmei:matcha_latte 工作台 · 抹茶 + 牛奶桶 → ×1
+lanmei:matcha_roll 烤箱 · 抹茶 + 面团 + 奶油 → ×1
+lanmei:menu_board 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 黑色染料 → ×1
+lanmei:mint 工作台 · 蕨 + 骨粉 → ×1
+lanmei:mint_tea 工作台 · 薄荷 + 绿茶 → ×1
+lanmei:mocha 工作台 · 浓缩咖啡 + 巧克力 + 牛奶桶 → ×1
+lanmei:order_board 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 纸 → ×1
+lanmei:pudding 烤箱 · 鸡蛋 + 炼乳 + 香草精 → ×1
+lanmei:puff 烤箱 · 奶油 + 面团 + 鸡蛋 → ×1
+lanmei:raspberry 工作台 · 红色染料 + 骨粉 → ×1
+lanmei:raspberry_cookie 烤箱 · 覆盆子 + 面粉 + 糖 → ×3
+lanmei:raspberry_ice_cream 工作台 · 覆盆子 + 奶油 + 冰 → ×1
+lanmei:raspberry_jam 工作台 · 覆盆子 + 糖 + 玻璃瓶 → ×1
+lanmei:raspberry_juice 工作台 · 覆盆子 + 玻璃瓶 → ×1
+lanmei:raspberry_pie 烤箱 · 覆盆子 + 面团 + 鸡蛋 → ×1
+lanmei:raspberry_shake 工作台 · 覆盆子 + 牛奶桶 + 糖 → ×1
+lanmei:raspberry_yogurt 工作台 · 覆盆子 + 酸奶 → ×1
+lanmei:roaster 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 熔炉 → ×1
+lanmei:stool 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 木棍 → ×1
+lanmei:strawberry 工作台 · 甜浆果 + 骨粉 → ×1
+lanmei:strawberry_cake 烤箱 · 草莓 + 面团 + 奶油 → ×1
+lanmei:strawberry_cookie 烤箱 · 草莓 + 面粉 + 糖 → ×3
+lanmei:strawberry_ice_cream 工作台 · 草莓 + 奶油 + 冰 → ×1
+lanmei:strawberry_jam 工作台 · 草莓 + 糖 + 玻璃瓶 → ×1
+lanmei:strawberry_juice 工作台 · 草莓 + 玻璃瓶 → ×1
+lanmei:strawberry_pie 烤箱 · 草莓 + 面团 + 鸡蛋 → ×1
+lanmei:strawberry_shake 工作台 · 草莓 + 牛奶桶 + 糖 → ×1
+lanmei:strawberry_yogurt 工作台 · 草莓 + 酸奶 → ×1
+lanmei:strong_coffee 咖啡机 · 深烘咖啡粉 + 水250mB → ×1
+lanmei:sweet_bread 烤箱 · 酵母 + 面团 + 炼乳 → ×1
+lanmei:syrup_pot 工作台 · 橡木木板 + 橡木木板 + 铁锭 + 炼药锅 → ×1
+lanmei:tea 工作台 · 橡树树叶 + 骨粉 → ×1
+lanmei:vanilla 工作台 · 白色染料 + 骨粉 → ×1
+lanmei:vanilla_extract 工作台 · 香草 + 玻璃瓶 → ×1
+lanmei:vanilla_ice_cream 工作台 · 香草精 + 奶油 + 冰 → ×1
+lanmei:yeast 工作台 · 小麦 + 糖 + 水桶 → ×1
+lanmei:yogurt 工作台 · 牛奶桶 + 甜浆果 → ×1
+lanmei:chair 工作台 · 木棍 + 木棍 + 云杉木板 + 云杉木台阶 → ×1
+lanmei:cookbook 工作台 · 书 + 蓝莓果实 → ×1
+lanmei:hazelnut_sapling 工作台 · 榛子 + 橡树树苗 → ×1
+lanmei:lemon_sapling 工作台 · 柠檬 + 橡树树苗 → ×1
+lanmei:plate 工作台 · 石英 + 黏土球 + 黏土球 → ×1
+lanmei:sofa 工作台 · 胡桃木椅 + 蓝色羊毛 + 蓝色羊毛 → ×1
+lanmei:blueberry_cake 工作台 · 牛奶桶 牛奶桶 牛奶桶 / 糖 鸡蛋 糖 / 蓝莓果实 蓝莓果实 蓝莓果实 → ×1
+lanmei:blueberry_cheesecake 工作台 · 奶酪 + 蓝莓果实 + 蓝莓果实 + 糖 + 鸡蛋 + 小麦 → ×1
+lanmei:blueberry_cheesecake 小桶 · 奶酪 + 蓝莓果实×3 + 糖 + 鸡蛋 → ×1
+lanmei:blueberry_cheesecake 烤箱 · 奶酪 + 蓝莓果实×2 + 糖 + 鸡蛋 + 小麦 → ×1
+lanmei:blueberry_cookie 工作台 · 蓝莓果实 + 小麦 + 小麦 + 糖 → ×8
+lanmei:blueberry_cookie 烤箱 · 蓝莓果实 + 小麦×2 + 糖 → ×16
+lanmei:blueberry_egg_tart 工作台 · 蓝莓果实 + 鸡蛋 + 糖 + 小麦 + 小麦 → ×1
+lanmei:blueberry_ice 工作台 · 蓝莓果实 + 玻璃瓶 + 冰 → ×1
+lanmei:blueberry_ice_cream 工作台 · 蓝莓牛奶 + 雪球 + 糖 → ×1
+lanmei:blueberry_ice_cream 小桶 · 蓝莓果实×2 + 雪球×2 + 糖 → ×2
+lanmei:blueberry_jam 工作台 · 蓝莓果实 + 玻璃瓶 + 糖 → ×1
+lanmei:blueberry_latte 工作台 · 蓝莓果实 + 牛奶桶 + 糖 → ×1
+lanmei:blueberry_milk 工作台 · 牛奶桶 + 蓝莓果实 + 玻璃瓶 + 糖 → ×1
+lanmei:blueberry_milkshake 工作台 · 蓝莓牛奶 + 冰 + 糖 → ×1
+lanmei:blueberry_pancake 工作台 · 小麦 + 小麦 + 牛奶桶 + 鸡蛋 + 蓝莓果实 + 糖 → ×2
+lanmei:blueberry_pie 工作台 · 蓝莓果实 + 蓝莓果实 + 蓝莓果实 + 小麦 + 小麦 + 糖 + 鸡蛋 → ×1
+lanmei:blueberry_pie 烤箱 · 蓝莓果实×3 + 小麦×2 + 糖 + 鸡蛋 → ×2
+lanmei:blueberry_pizza 工作台 · 空 面包 空 / 面包 蓝莓果实 面包 / 空 面包 空 → ×1
+lanmei:blueberry_pizza 烤箱 · 面包×4 + 蓝莓果实 → ×2
+lanmei:blueberry_scone 工作台 · 蓝莓果实 + 小麦 + 小麦 + 糖 + 鸡蛋 → ×1
+lanmei:blueberry_waffle 工作台 · 小麦 + 小麦 + 牛奶桶 + 鸡蛋 + 蓝莓果实 + 糖 + 蜂蜜瓶 → ×2
+lanmei:blueberry_waffle 小桶 · 小麦×3 + 鸡蛋 + 蓝莓果实×2 + 糖 → ×3
+lanmei:blueberry_wine 小桶 · 蓝莓果实×3 + 糖×2 + 玻璃瓶 → ×1
+lanmei:cheese 工作台 · 牛奶桶 + 糖 + 蜂蜜 → ×1
+lanmei:coffee_beans 小桶 · 可可豆×2 → ×2
+lanmei:coffee 咖啡机 · 咖啡粉 + 水250mB → ×1
+lanmei:coffee_cup 工作台 · 玻璃 空 玻璃 / 玻璃 玻璃 玻璃 → ×2
+lanmei:ground_coffee 咖啡机 · 咖啡豆 → ×1
+lanmei:coffee_machine 工作台 · 铁锭 铁锭 铁锭 / 铁锭 玻璃 铁锭 / 铁锭 铁锭 铁锭 → ×1
+lanmei:latte 咖啡机 · 咖啡粉 + 牛奶 + 水250mB → ×1
+lanmei:oven 工作台 · 石砖 石砖 石砖 / 石砖 熔炉 石砖 / 石砖 石砖 石砖 → ×1
+lanmei:small_barrel 工作台 · 木板 木板 木板 / 木板 蜜脾 木板 / 木板 木板 木板 → ×1
+lanmei:tiramisu 工作台 · 牛奶桶 + 糖 + 奶酪 + 面包 + 鸡蛋 + 可可豆 → ×1
+lanmei:wine_glass 工作台 · 空 玻璃 空 / 玻璃 空 玻璃 / 空 玻璃 空 → ×1
+lanmei:flour 手摇磨豆机 · 小麦
+lanmei:ground_coffee 手摇磨豆机 · 咖啡豆
+lanmei:light_grounds 手摇磨豆机 · 浅烘咖啡豆
+lanmei:medium_grounds 手摇磨豆机 · 中烘咖啡豆
+lanmei:dark_grounds 手摇磨豆机 · 深烘咖啡豆
+lanmei:matcha 手摇磨豆机 · 干茶叶
+lanmei:light_roast 咖啡烘焙机 · 咖啡豆
+lanmei:medium_roast 咖啡烘焙机 · 浅烘咖啡豆
+lanmei:dark_roast 咖啡烘焙机 · 中烘咖啡豆
+lanmei:cream 搅拌机 · 牛奶桶
+lanmei:strawberry_juice 搅拌机 · 草莓
+lanmei:raspberry_juice 搅拌机 · 覆盆子
+lanmei:blackberry_juice 搅拌机 · 黑莓
+lanmei:cranberry_juice 搅拌机 · 蔓越莓
+lanmei:lemon_juice 搅拌机 · 柠檬
+lanmei:vanilla_ice_cream 冰激凌机 · 奶油
+lanmei:strawberry_ice_cream 冰激凌机 · 草莓奶昔
+lanmei:raspberry_ice_cream 冰激凌机 · 覆盆子奶昔
+lanmei:blackberry_ice_cream 冰激凌机 · 黑莓奶昔
+lanmei:cheese 奶酪压制机 · 牛奶桶
+lanmei:butter 奶酪压制机 · 奶油
+lanmei:dried_tea 晒干架 · 茶叶
+lanmei:dried_berries 晒干架 · 蓝莓果实
+lanmei:dried_berries 晒干架 · 蔓越莓
+lanmei:dried_berries 晒干架 · 覆盆子
+lanmei:yogurt 发酵罐 · 牛奶桶
+lanmei:yeast 发酵罐 · 小麦
+lanmei:caramel 糖浆锅 · 糖
+lanmei:honey_syrup 糖浆锅 · 蜜脾
+lanmei:vanilla_extract 糖浆锅 · 香草
+lanmei:fried_egg 平底锅 · 鸡蛋
+lanmei:bacon 平底锅 · porkchop
+lanmei:banana_slice 水果切板 · 香蕉
+lanmei:peach_slice 水果切板 · 桃子
+lanmei:toast 烤面包机 · bread
+lanmei:plain_waffle 华夫饼机 · 面团
+lanmei:foam 牛奶打泡机 · 牛奶桶
+lanmei:apple_juice 榨汁机 · 苹果
+lanmei:orange_juice 榨汁机 · 橙子
+lanmei:crushed_ice 制冰机 · 水桶
+lanmei:chocolate_berry 巧克力喷泉 · 草莓
+lanmei:chocolate_banana 巧克力喷泉 · 香蕉
+lanmei:espresso 自动售货机 · 蓝莓金币
+lanmei:toast 自动售货机 · emerald
+lanmei:afternoon 工作台 · 紫水晶碎片 + 蓝莓金币 + 蓝莓果实 → ×1
+lanmei:grape 工作台 · 覆盆子 + 木棍 + 藤蔓 → ×1
+lanmei:grape_jam 工作台 · 葡萄 + 糖 + 玻璃瓶 → ×1
+lanmei:grape_juice 工作台 · 葡萄 + 玻璃瓶 → ×1
+lanmei:conservatory_glass 工作台 · 玻璃 ×2 + 铜锭 → ×4
+lanmei:picking_basket 工作台 · 木棍 + 线 + 竹子 → ×1
+lanmei:cup_rack 工作台 · 木棍 ×2 + 咖啡杯
+lanmei:potted_berry 工作台 · 花盆 + 蓝莓果实
+lanmei:hanging_vines 工作台 · 锁链 + 藤蔓 + 花盆
+lanmei:neon_lamp 工作台 · 荧光墨囊 + 海晶灯
+lanmei:blinds 工作台 · 木棍 ×2 + 线

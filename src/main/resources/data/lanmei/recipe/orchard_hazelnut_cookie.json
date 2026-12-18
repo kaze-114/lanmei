@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:hazelnut"
+    },
+    {
+      "item": "lanmei:flour"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "id": "lanmei:hazelnut_cookie",
+    "count": 3
+  }
+}

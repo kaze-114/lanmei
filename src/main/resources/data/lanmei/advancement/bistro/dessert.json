@@ -1,0 +1,65 @@
+{
+  "display": {
+    "icon": {
+      "id": "lanmei:royal_parfait"
+    },
+    "title": {
+      "text": "甜品大师"
+    },
+    "description": {
+      "text": "收集草莓千层、莓果挞、马卡龙和皇家芭菲"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "strawberry_cake": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:strawberry_cake"
+          }
+        ]
+      }
+    },
+    "berry_tart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:berry_tart"
+          }
+        ]
+      }
+    },
+    "blueberry_macaron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:blueberry_macaron"
+          }
+        ]
+      }
+    },
+    "royal_parfait": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:royal_parfait"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "lanmei:bistro/coffee",
+  "rewards": {
+    "experience": 40,
+    "loot": [
+      "lanmei:festival_reward"
+    ]
+  }
+}

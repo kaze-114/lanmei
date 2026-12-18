@@ -1,0 +1,42 @@
+{
+  "textures": {
+    "particle": "lanmei:block/coffee_cup_side",
+    "side": "lanmei:block/coffee_cup_side",
+    "top": "lanmei:block/coffee_cup_top",
+    "bottom": "lanmei:block/coffee_cup_bottom"
+  },
+  "elements": [
+    {
+      "from": [
+        5,
+        0,
+        5
+      ],
+      "to": [
+        11,
+        6,
+        11
+      ],
+      "faces": {
+        "down": {
+          "texture": "#bottom"
+        },
+        "up": {
+          "texture": "#top"
+        },
+        "north": {
+          "texture": "#side"
+        },
+        "south": {
+          "texture": "#side"
+        },
+        "west": {
+          "texture": "#side"
+        },
+        "east": {
+          "texture": "#side"
+        }
+      }
+    }
+  ]
+}

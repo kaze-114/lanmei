@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:cherry"
+    },
+    {
+      "item": "lanmei:crushed_ice"
+    },
+    {
+      "item": "lanmei:sugar_syrup"
+    }
+  ],
+  "result": {
+    "id": "lanmei:cherry_soda",
+    "count": 1
+  }
+}

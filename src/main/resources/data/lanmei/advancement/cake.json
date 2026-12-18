@@ -1,0 +1,36 @@
+{
+  "parent": "lanmei:root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "lanmei:blueberry_cake"
+    },
+    "title": {
+      "translate": "advancements.lanmei.cake.title"
+    },
+    "description": {
+      "translate": "advancements.lanmei.cake.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_cake": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:blueberry_cake"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_cake"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

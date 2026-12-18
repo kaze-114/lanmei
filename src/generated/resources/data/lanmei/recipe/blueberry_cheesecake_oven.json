@@ -1,0 +1,26 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "tag": "c:foods/cheese"
+    },
+    {
+      "count": 2,
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "tag": "c:crops/wheat"
+    }
+  ],
+  "processing_time": 280,
+  "result": {
+    "count": 1,
+    "id": "lanmei:blueberry_cheesecake"
+  }
+}

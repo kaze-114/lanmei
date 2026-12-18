@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "lanmei:lanmei",
+    "lanmei:raspberry",
+    "lanmei:blackberry",
+    "lanmei:cranberry",
+    "lanmei:strawberry",
+    "lanmei:lemon",
+    "lanmei:orchardapple",
+    "lanmei:peach",
+    "lanmei:orange",
+    "lanmei:banana",
+    "lanmei:cherry",
+    "lanmei:grape"
+  ]
+}

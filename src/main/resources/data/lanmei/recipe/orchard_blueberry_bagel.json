@@ -1,0 +1,15 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "lanmei:dough"
+    }
+  ],
+  "result": {
+    "id": "lanmei:blueberry_bagel",
+    "count": 1
+  }
+}

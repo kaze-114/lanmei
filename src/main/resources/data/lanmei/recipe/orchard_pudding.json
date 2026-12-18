@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "lanmei:condensed_milk"
+    },
+    {
+      "item": "lanmei:vanilla_extract"
+    }
+  ],
+  "result": {
+    "id": "lanmei:pudding",
+    "count": 1
+  }
+}

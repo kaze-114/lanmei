@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:chocolate"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "id": "lanmei:lava_cake",
+    "count": 1
+  }
+}

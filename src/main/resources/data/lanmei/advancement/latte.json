@@ -1,0 +1,36 @@
+{
+  "parent": "lanmei:coffee",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "lanmei:latte"
+    },
+    "title": {
+      "translate": "advancements.lanmei.latte.title"
+    },
+    "description": {
+      "translate": "advancements.lanmei.latte.description"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_latte": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:latte"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_latte"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

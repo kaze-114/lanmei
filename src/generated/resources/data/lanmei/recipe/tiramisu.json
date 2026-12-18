@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:buckets/milk"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:foods/cheese"
+    },
+    {
+      "tag": "c:foods/bread"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "tag": "c:crops/cocoa_bean"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "lanmei:tiramisu"
+  }
+}

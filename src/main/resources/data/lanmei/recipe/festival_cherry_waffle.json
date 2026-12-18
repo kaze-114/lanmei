@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:plain_waffle"
+    },
+    {
+      "item": "lanmei:cherry"
+    },
+    {
+      "item": "lanmei:cream"
+    }
+  ],
+  "result": {
+    "id": "lanmei:cherry_waffle",
+    "count": 1
+  }
+}

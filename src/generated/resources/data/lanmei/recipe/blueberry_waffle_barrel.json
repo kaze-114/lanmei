@@ -1,0 +1,23 @@
+{
+  "type": "lanmei:small_barrel",
+  "ingredients": [
+    {
+      "count": 3,
+      "tag": "c:crops/wheat"
+    },
+    {
+      "tag": "c:eggs"
+    },
+    {
+      "count": 2,
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "id": "lanmei:blueberry_waffle"
+  }
+}

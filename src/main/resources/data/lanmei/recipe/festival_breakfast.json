@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:bacon"
+    },
+    {
+      "item": "lanmei:fried_egg"
+    },
+    {
+      "item": "lanmei:toast"
+    }
+  ],
+  "result": {
+    "id": "lanmei:breakfast",
+    "count": 1
+  }
+}

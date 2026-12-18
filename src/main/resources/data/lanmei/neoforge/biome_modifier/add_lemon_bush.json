@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:savanna",
+  "features": "lanmei:patch_lemon_bush",
+  "step": "vegetal_decoration"
+}

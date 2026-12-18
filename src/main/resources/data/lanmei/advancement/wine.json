@@ -1,0 +1,36 @@
+{
+  "parent": "lanmei:root",
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "lanmei:blueberry_wine"
+    },
+    "title": {
+      "translate": "advancements.lanmei.wine.title"
+    },
+    "description": {
+      "translate": "advancements.lanmei.wine.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_wine": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:blueberry_wine"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_wine"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

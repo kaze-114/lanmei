@@ -1,0 +1,21 @@
+{
+  "type": "lanmei:small_barrel",
+  "ingredients": [
+    {
+      "count": 3,
+      "item": "lanmei:lanmei"
+    },
+    {
+      "count": 2,
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:glass_bottle"
+    }
+  ],
+  "processing_time": 240,
+  "result": {
+    "count": 1,
+    "id": "lanmei:blueberry_wine"
+  }
+}

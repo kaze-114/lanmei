@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:espresso"
+    },
+    {
+      "item": "lanmei:caramel"
+    },
+    {
+      "item": "lanmei:cream"
+    }
+  ],
+  "result": {
+    "id": "lanmei:caramel_macchiato",
+    "count": 1
+  }
+}

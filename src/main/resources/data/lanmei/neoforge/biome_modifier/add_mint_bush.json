@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "minecraft:meadow",
+  "features": "lanmei:patch_mint_bush",
+  "step": "vegetal_decoration"
+}

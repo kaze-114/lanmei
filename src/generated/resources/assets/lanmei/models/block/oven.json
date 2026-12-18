@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "lanmei:block/oven_front",
+    "side": "lanmei:block/oven_side",
+    "top": "lanmei:block/oven_top"
+  }
+}

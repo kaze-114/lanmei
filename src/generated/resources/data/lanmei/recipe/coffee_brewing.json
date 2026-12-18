@@ -1,0 +1,12 @@
+{
+  "type": "lanmei:coffee_machine",
+  "ingredient": {
+    "item": "lanmei:ground_coffee"
+  },
+  "result": {
+    "count": 1,
+    "id": "lanmei:coffee"
+  },
+  "stage": "brew",
+  "water": 250
+}

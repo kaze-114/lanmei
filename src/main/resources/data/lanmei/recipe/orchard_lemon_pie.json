@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:lemon"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "result": {
+    "id": "lanmei:lemon_pie",
+    "count": 1
+  }
+}

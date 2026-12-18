@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:oak_planks"
+    },
+    {
+      "item": "minecraft:oak_planks"
+    },
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "lanmei:coffee_beans"
+    }
+  ],
+  "result": {
+    "id": "lanmei:bean_crate",
+    "count": 1
+  }
+}

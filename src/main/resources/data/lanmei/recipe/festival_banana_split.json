@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:banana_slice"
+    },
+    {
+      "item": "lanmei:vanilla_ice_cream"
+    },
+    {
+      "item": "lanmei:chocolate"
+    }
+  ],
+  "result": {
+    "id": "lanmei:banana_split",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:coconutpalm"
+    },
+    {
+      "item": "lanmei:espresso"
+    },
+    {
+      "item": "lanmei:foam"
+    }
+  ],
+  "result": {
+    "id": "lanmei:tropical_latte",
+    "count": 1
+  }
+}

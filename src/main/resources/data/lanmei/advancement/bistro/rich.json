@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "lanmei:cafe_token"
+    },
+    "title": {
+      "text": "咖啡大亨"
+    },
+    "description": {
+      "text": "累计获得 1000 枚堂食金币"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "done": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "lanmei:bistro/master",
+  "rewards": {
+    "experience": 40,
+    "loot": [
+      "lanmei:festival_reward"
+    ]
+  }
+}

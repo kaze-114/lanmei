@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:strawberry"
+    },
+    {
+      "item": "lanmei:cranberry"
+    },
+    {
+      "item": "lanmei:dough"
+    }
+  ],
+  "result": {
+    "id": "lanmei:berry_pie",
+    "count": 1
+  }
+}

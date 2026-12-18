@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:matcha"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "lanmei:cream"
+    }
+  ],
+  "result": {
+    "id": "lanmei:matcha_roll",
+    "count": 1
+  }
+}

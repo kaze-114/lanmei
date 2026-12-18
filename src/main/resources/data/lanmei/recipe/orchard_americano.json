@@ -1,0 +1,12 @@
+{
+  "type": "lanmei:coffee_machine",
+  "stage": "brew",
+  "water": 250,
+  "ingredient": {
+    "item": "lanmei:light_grounds"
+  },
+  "result": {
+    "id": "lanmei:americano",
+    "count": 1
+  }
+}

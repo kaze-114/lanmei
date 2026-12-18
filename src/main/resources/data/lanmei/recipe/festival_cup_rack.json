@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "minecraft:stick"
+    },
+    {
+      "item": "lanmei:coffee_cup"
+    }
+  ],
+  "result": {
+    "id": "lanmei:cup_rack",
+    "count": 1
+  }
+}

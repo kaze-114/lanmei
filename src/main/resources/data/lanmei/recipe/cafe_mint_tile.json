@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:prismarine_shard"
+    },
+    {
+      "item": "lanmei:cafe_token"
+    }
+  ],
+  "result": {
+    "id": "lanmei:mint_tile",
+    "count": 16
+  }
+}

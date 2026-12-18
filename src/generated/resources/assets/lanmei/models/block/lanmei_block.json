@@ -1,0 +1,11 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "lanmei:block/lanmei_block_bottom",
+    "east": "lanmei:block/lanmei_block_side",
+    "north": "lanmei:block/lanmei_block_side",
+    "south": "lanmei:block/lanmei_block_side",
+    "up": "lanmei:block/lanmei_block_top",
+    "west": "lanmei:block/lanmei_block_side"
+  }
+}

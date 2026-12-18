@@ -1,0 +1,13 @@
+{
+  "values": {
+    "lanmei:lanmei": {
+      "chance": 0.5
+    },
+    "lanmei:blueberry_cookie": {
+      "chance": 0.85
+    },
+    "lanmei:blueberry_pie": {
+      "chance": 1.0
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lanmei:block/coconutpalm_sapling"
+  }
+}

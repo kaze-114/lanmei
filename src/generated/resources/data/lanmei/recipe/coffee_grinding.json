@@ -1,0 +1,12 @@
+{
+  "type": "lanmei:coffee_machine",
+  "ingredient": {
+    "item": "lanmei:coffee_beans"
+  },
+  "processing_time": 120,
+  "result": {
+    "count": 1,
+    "id": "lanmei:ground_coffee"
+  },
+  "stage": "grind"
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:mint"
+    },
+    {
+      "item": "lanmei:green_tea"
+    }
+  ],
+  "result": {
+    "id": "lanmei:mint_tea",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "door=0": {
+      "model": "lanmei:block/fridge"
+    },
+    "door=1": {
+      "model": "lanmei:block/fridge_open1"
+    },
+    "door=2": {
+      "model": "lanmei:block/fridge_open2"
+    },
+    "door=3": {
+      "model": "lanmei:block/fridge_open3"
+    }
+  }
+}

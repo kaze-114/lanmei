@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:green_dye"
+    },
+    {
+      "item": "lanmei:cafe_token"
+    },
+    {
+      "item": "lanmei:cafe_token"
+    }
+  ],
+  "result": {
+    "id": "lanmei:matcha_lantern",
+    "count": 1
+  }
+}

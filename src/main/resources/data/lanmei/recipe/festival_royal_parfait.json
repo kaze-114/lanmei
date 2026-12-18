@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:golden_mango"
+    },
+    {
+      "item": "lanmei:cream"
+    },
+    {
+      "item": "lanmei:giant_blueberry"
+    }
+  ],
+  "result": {
+    "id": "lanmei:royal_parfait",
+    "count": 1
+  }
+}

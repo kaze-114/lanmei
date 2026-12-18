@@ -1,0 +1,24 @@
+{
+  "type": "lanmei:small_barrel",
+  "ingredients": [
+    {
+      "tag": "c:foods/cheese"
+    },
+    {
+      "count": 3,
+      "item": "lanmei:lanmei"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "processing_time": 240,
+  "requires_water": false,
+  "result": {
+    "count": 1,
+    "id": "lanmei:blueberry_cheesecake"
+  }
+}

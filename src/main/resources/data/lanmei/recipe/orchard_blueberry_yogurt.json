@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:yogurt"
+    },
+    {
+      "item": "lanmei:lanmei"
+    }
+  ],
+  "result": {
+    "id": "lanmei:blueberry_yogurt",
+    "count": 1
+  }
+}

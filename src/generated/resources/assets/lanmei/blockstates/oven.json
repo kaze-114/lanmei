@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "lanmei:block/oven",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "lanmei:block/oven"
+    },
+    "facing=south": {
+      "model": "lanmei:block/oven",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lanmei:block/oven",
+      "y": 270
+    }
+  }
+}

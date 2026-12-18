@@ -1,0 +1,14 @@
+{
+  "type": "lanmei:coffee_machine",
+  "ingredient": {
+    "item": "lanmei:ground_coffee"
+  },
+  "processing_time": 240,
+  "requires_milk": true,
+  "result": {
+    "count": 1,
+    "id": "lanmei:latte"
+  },
+  "stage": "brew",
+  "water": 250
+}

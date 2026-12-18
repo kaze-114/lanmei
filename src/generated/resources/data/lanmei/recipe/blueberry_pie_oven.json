@@ -1,0 +1,24 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "count": 3,
+      "item": "lanmei:lanmei"
+    },
+    {
+      "count": 2,
+      "tag": "c:crops/wheat"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:eggs"
+    }
+  ],
+  "processing_time": 240,
+  "result": {
+    "count": 2,
+    "id": "lanmei:blueberry_pie"
+  }
+}

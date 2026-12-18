@@ -1,0 +1,15 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:butter"
+    },
+    {
+      "item": "lanmei:dough"
+    }
+  ],
+  "result": {
+    "id": "lanmei:croissant",
+    "count": 1
+  }
+}

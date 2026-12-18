@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "north": "lanmei:block/order_board",
+    "south": "lanmei:block/order_board",
+    "up": "lanmei:block/cafe_top",
+    "down": "lanmei:block/cafe_top",
+    "east": "lanmei:block/cafe_side",
+    "west": "lanmei:block/cafe_side",
+    "particle": "lanmei:block/order_board"
+  }
+}

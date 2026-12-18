@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "berries=false": {
+      "model": "lanmei:block/coconutpalm_leaves"
+    },
+    "berries=true": {
+      "model": "lanmei:block/coconutpalm_leaves_ripe"
+    }
+  }
+}

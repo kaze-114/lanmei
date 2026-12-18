@@ -1,0 +1,105 @@
+{
+  "display": {
+    "icon": {
+      "id": "lanmei:lemon_sapling"
+    },
+    "title": {
+      "text": "果园主人"
+    },
+    "description": {
+      "text": "收集全部八种果树苗"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "lemon_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:lemon_sapling"
+          }
+        ]
+      }
+    },
+    "hazelnut_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:hazelnut_sapling"
+          }
+        ]
+      }
+    },
+    "orchardapple_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:orchardapple_sapling"
+          }
+        ]
+      }
+    },
+    "peach_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:peach_sapling"
+          }
+        ]
+      }
+    },
+    "orange_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:orange_sapling"
+          }
+        ]
+      }
+    },
+    "cherry_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:cherry_sapling"
+          }
+        ]
+      }
+    },
+    "banana_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:banana_sapling"
+          }
+        ]
+      }
+    },
+    "coconutpalm_sapling": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "lanmei:coconutpalm_sapling"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "lanmei:bistro/start",
+  "rewards": {
+    "experience": 40,
+    "loot": [
+      "lanmei:festival_reward"
+    ]
+  }
+}

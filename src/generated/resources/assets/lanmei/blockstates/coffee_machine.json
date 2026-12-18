@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "lanmei:block/coffee_machine",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "lanmei:block/coffee_machine"
+    },
+    "facing=south": {
+      "model": "lanmei:block/coffee_machine",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "lanmei:block/coffee_machine",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lanmei:cranberry"
+    },
+    {
+      "item": "lanmei:cream"
+    },
+    {
+      "item": "minecraft:ice"
+    }
+  ],
+  "result": {
+    "id": "lanmei:cranberry_ice_cream",
+    "count": 1
+  }
+}

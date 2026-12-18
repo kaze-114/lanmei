@@ -1,0 +1,18 @@
+{
+  "type": "lanmei:oven",
+  "ingredients": [
+    {
+      "item": "lanmei:yeast"
+    },
+    {
+      "item": "lanmei:dough"
+    },
+    {
+      "item": "lanmei:condensed_milk"
+    }
+  ],
+  "result": {
+    "id": "lanmei:sweet_bread",
+    "count": 1
+  }
+}

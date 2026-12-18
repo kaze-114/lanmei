@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "lanmei:block/coffee_machine_front",
+    "side": "lanmei:block/coffee_machine_side",
+    "top": "lanmei:block/coffee_machine_top"
+  }
+}
