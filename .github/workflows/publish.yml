@@ -1,0 +1,61 @@
+name: Publish Blueberry Tales
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish.yml', '.github/publish.py', 'distribution/**']
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      target:
+        type: choice
+        options: [check, both, modrinth, curseforge]
+        default: check
+        required: true
+      tag:
+        description: "Leave empty for the bundled 1.0.0, otherwise enter a published release tag"
+        type: string
+        required: false
+
+permissions:
+  contents: read
+concurrency:
+  group: lanmei-platform-publish
+  cancel-in-progress: false
+jobs:
+  upload:
+    if: github.event_name == 'release' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [modrinth, curseforge]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Prepare exact release file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+        run: |
+          if [[ -n "$TAG" ]]; then
+            [[ "$TAG" =~ ^v?[0-9]+\.[0-9]+\.[0-9]+$ ]] || exit 1
+            gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "lanmei-${TAG#v}.jar"
+            gh release view "$TAG" -R "$GITHUB_REPOSITORY" --json body --jq .body > notes.md
+          else
+            cp distribution/lanmei-1.0.0.jar .
+            cp distribution/notes.md .
+          fi
+          python3 .github/publish.py check
+      - name: Publish to selected platform
+        if: (github.event_name == 'release' && !github.event.release.prerelease) || inputs.target == 'both' || inputs.target == matrix.platform
+        env:
+          PROJECT: ${{ matrix.platform == 'modrinth' && vars.MODRINTH_PROJECT_ID || '' }}
+          CF_PROJECT: ${{ matrix.platform == 'curseforge' && vars.CURSEFORGE_PROJECT_ID || '' }}
+          MR_TOKEN: ${{ matrix.platform == 'modrinth' && secrets.MODRINTH_TOKEN || '' }}
+          CF_TOKEN: ${{ matrix.platform == 'curseforge' && secrets.CURSEFORGE_TOKEN || '' }}
+        run: python3 .github/publish.py "${{ matrix.platform }}"
+
